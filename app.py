@@ -10,8 +10,8 @@ API_KEY = st.secrets["MP_API_KEY"]
 # 1. Page Configuration (Makes the app wide and gives it a title)
 st.set_page_config(page_title="Battery Informatics Dashboard", layout="wide")
 
-st.title("🔋 Na-ion Cathode Screener")
-st.write("Welcome to your custom Materials Project dashboard! Enter elements below to find stable candidate materials.")
+st.title("🔋 Battery Informatics Dashboard")
+st.write("Welcome to your Materials Project dashboard! Enter elements below to find stable candidate materials.")
 
 # 2. The Sidebar (For User Inputs)
 st.sidebar.header("Search Parameters")
